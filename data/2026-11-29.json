@@ -1,0 +1,356 @@
+{
+  "date": "2026-11-29 10:23",
+  "gold": {
+    "price": 783.7322375295385,
+    "change": 22.19702316459575,
+    "change_pct": 2.9147730460640915
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "raw": "Argentina's bid to stop Falklands oil drilling rejected A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+        "published": "Sat, 28 No",
+        "source": "国际新闻",
+        "summary": "Argentina's bid to stop Falklands oil drilling rejected"
+      },
+      {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "raw": "Dozens killed in Myanmar military strikes on wedding venue and school Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "published": "Sat, 28 No",
+        "source": "国际新闻",
+        "summary": "Dozens killed in Myanmar military strikes on wedding venue and school"
+      },
+      {
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "raw": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+        "published": "Sat, 28 No",
+        "source": "国际新闻",
+        "summary": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
+      },
+      {
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+        "raw": "OpenAI counter-sues Apple over alleged theft of trade secrets The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+        "published": "Sat, 28 No",
+        "source": "国际新闻",
+        "summary": "OpenAI counter-sues Apple over alleged theft of trade secrets"
+      },
+      {
+        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "raw": "Afghanistan explosion kills 10 students and injures more than 100, official says A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+        "published": "Sat, 28 No",
+        "source": "国际新闻",
+        "summary": "Afghanistan explosion kills 10 students and injures more than 100, official says"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "raw": "Iran reportedly used Starlink in military operations against U.S. Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "published": "Sat, 28 No",
+        "source": "科技",
+        "summary": "Iran reportedly used Starlink in military operations against U.S."
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "raw": "Anthropic denies that Claude is ‘trained to sabotage work’ Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "published": "Sat, 28 No",
+        "source": "科技",
+        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "raw": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "published": "Sat, 28 No",
+        "source": "科技",
+        "summary": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+      },
+      {
+        "title": "This new sports app is designed specifically for women’s sports",
+        "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+        "raw": "This new sports app is designed specifically for women’s sports A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+        "published": "Sat, 28 No",
+        "source": "科技",
+        "summary": "This new sports app is designed specifically for women’s sports"
+      },
+      {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "raw": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "published": "Sat, 28 No",
+        "source": "科技",
+        "summary": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+        "raw": "Options Show Skepticism in World’s Best Stock Market This Month India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+        "published": "Sun, 29 No",
+        "source": "国际财经",
+        "summary": "Options Show Skepticism in World’s Best Stock Market This Month"
+      },
+      {
+        "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+        "raw": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+        "published": "Sun, 29 No",
+        "source": "国际财经",
+        "summary": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels"
+      },
+      {
+        "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+        "raw": "Brazil’s Police Arrest Banker With Ties to Banco Master Case Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+        "published": "Sat, 28 No",
+        "source": "国际财经",
+        "summary": "Brazil’s Police Arrest Banker With Ties to Banco Master Case"
+      },
+      {
+        "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+        "raw": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
+        "published": "Sat, 28 No",
+        "source": "国际财经",
+        "summary": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group"
+      },
+      {
+        "title": "Busiest Weekend For Holiday Shopping",
+        "url": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+        "raw": "Busiest Weekend For Holiday Shopping The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence Schrad, The Metropolitan",
+        "published": "Sat, 28 No",
+        "source": "国际财经",
+        "summary": "Busiest Weekend For Holiday Shopping"
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "raw": "Anthropic denies that Claude is ‘trained to sabotage work’ Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "published": "Sat, 28 No",
+        "source": "全球AI",
+        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "raw": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "published": "Sat, 28 No",
+        "source": "全球AI",
+        "summary": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+      },
+      {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "raw": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "published": "Sat, 28 No",
+        "source": "全球AI",
+        "summary": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security"
+      },
+      {
+        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+        "raw": "Nvidia hits pause on chip shipments to Southeast Asia Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+        "published": "Thu, 26 No",
+        "source": "全球AI",
+        "summary": "Nvidia hits pause on chip shipments to Southeast Asia"
+      },
+      {
+        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+        "raw": "Grand Theft Auto VI proves why efficiency isn’t a virtue On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+        "published": "Thu, 26 No",
+        "source": "全球AI",
+        "summary": "Grand Theft Auto VI proves why efficiency isn’t a virtue"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+        "raw": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage \nOn 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a mili",
+        "published": "Wed, 25 No",
+        "source": "全球机器人",
+        "summary": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
+      },
+      {
+        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "raw": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, SANTA CLARA, CAEnjoy",
+        "published": "Fri, 20 No",
+        "source": "全球机器人",
+        "summary": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
+      },
+      {
+        "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+        "url": "https://spectrum.ieee.org/telesurgery-stroke",
+        "raw": "Can Robots Bring Stroke Surgery to Remote Hospitals? \nI am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracki",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "Can Robots Bring Stroke Surgery to Remote Hospitals?"
+      },
+      {
+        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+        "raw": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace? \nThis article is brought to you by VicOne.VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?"
+      },
+      {
+        "title": "Why Skydio Built a Lopsided Drone",
+        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+        "raw": "Why Skydio Built a Lopsided Drone \nSkydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made, this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers, instead focusing on drone platforms for p",
+        "published": "Sun, 15 No",
+        "source": "全球机器人",
+        "summary": "Why Skydio Built a Lopsided Drone"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "peroenajak123/atp-tennis-tournament-tracker-sportmicro-api",
+        "url": "https://github.com/peroenajak123/atp-tennis-tournament-tracker-sportmicro-api",
+        "raw": "peroenajak123/atp-tennis-tournament-tracker-sportmicro-api: None Stars:4 Language:JavaScript",
+        "stars": 4,
+        "published": "2026-11-29",
+        "summary": "peroenajak123/atp-tennis-tournament-tracker-sportmicro-api"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "lugamii/fossil",
+        "url": "https://github.com/lugamii/fossil",
+        "raw": "lugamii/fossil: FOSSIL - Forgotten Open-Source Software Implementation Lifecycle. The rewrite hype cycle. Stars:3 Language:HTML",
+        "stars": 3,
+        "published": "2026-11-29",
+        "summary": "lugamii/fossil"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "lead-cmyk/lead-cmyk",
+        "url": "https://github.com/lead-cmyk/lead-cmyk",
+        "raw": "lead-cmyk/lead-cmyk: None Stars:2 Language:None",
+        "stars": 2,
+        "published": "2026-11-29",
+        "summary": "lead-cmyk/lead-cmyk"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "dwdwdw2ed211/didactic-octo-pancake",
+        "url": "https://github.com/dwdwdw2ed211/didactic-octo-pancake",
+        "raw": "dwdwdw2ed211/didactic-octo-pancake: sdhd Stars:2 Language:None",
+        "stars": 2,
+        "published": "2026-11-29",
+        "summary": "dwdwdw2ed211/didactic-octo-pancake"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "ItzRaihanMC5656/TableCihuy",
+        "url": "https://github.com/ItzRaihanMC5656/TableCihuy",
+        "raw": "ItzRaihanMC5656/TableCihuy: Library Python untuk Table Kece Stars:2 Language:Python",
+        "stars": 2,
+        "published": "2026-11-29",
+        "summary": "ItzRaihanMC5656/TableCihuy"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "demir02dz/claude-code-cli",
+        "url": "https://github.com/demir02dz/claude-code-cli",
+        "raw": "demir02dz/claude-code-cli: Claude Code CLI: command-line client with a no-cost tier, scoped feature set",
+        "stars": 211,
+        "published": "2026-11-26",
+        "summary": "demir02dz/claude-code-cli"
+      },
+      {
+        "source": "GitHub",
+        "title": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "raw": "nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+        "stars": 3001,
+        "published": "2026-11-25",
+        "summary": "nexu-io/opengame"
+      },
+      {
+        "source": "GitHub",
+        "title": "matheusmongarde/garimpo",
+        "url": "https://github.com/matheusmongarde/garimpo",
+        "raw": "matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+        "stars": 248,
+        "published": "2026-11-24",
+        "summary": "matheusmongarde/garimpo"
+      },
+      {
+        "source": "GitHub",
+        "title": "GGarces36/ai-coding-agent-tool",
+        "url": "https://github.com/GGarces36/ai-coding-agent-tool",
+        "raw": "GGarces36/ai-coding-agent-tool: AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling",
+        "stars": 210,
+        "published": "2026-11-26",
+        "summary": "GGarces36/ai-coding-agent-tool"
+      },
+      {
+        "source": "GitHub",
+        "title": "uxpilot-ai/frontend-design-skill",
+        "url": "https://github.com/uxpilot-ai/frontend-design-skill",
+        "raw": "uxpilot-ai/frontend-design-skill: Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+        "stars": 194,
+        "published": "2026-11-25",
+        "summary": "uxpilot-ai/frontend-design-skill"
+      }
+    ]
+  }
+}
