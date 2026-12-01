@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-01 18:02",
+  "gold": {
+    "price": 787.0039628980661,
+    "change": 1.9274615396980153,
+    "change_pct": 0.24551257569969945
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "raw": "Los Angeles braces for 'life-threatening' storms and flash floods Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves. ",
+        "published": "Tue, 01 De",
+        "source": "国际新闻",
+        "summary": "Los Angeles braces for 'life-threatening' storms and flash floods"
+      },
+      {
+        "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy ",
+        "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+        "raw": "Nvidia's Huang faces national security questions from Congress over alleged China spy  The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump. ",
+        "published": "Tue, 01 De",
+        "source": "国际新闻",
+        "summary": "Nvidia's Huang faces national security questions from Congress over alleged China spy "
+      },
+      {
+        "title": "US judge pauses planned firing squad execution of Fort Hood attacker ",
+        "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "raw": "US judge pauses planned firing squad execution of Fort Hood attacker  Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+        "published": "Tue, 01 De",
+        "source": "国际新闻",
+        "summary": "US judge pauses planned firing squad execution of Fort Hood attacker "
+      },
+      {
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+        "raw": "Anthropic says it has found theoretical weaknesses in encryption technology It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+        "published": "Tue, 01 De",
+        "source": "国际新闻",
+        "summary": "Anthropic says it has found theoretical weaknesses in encryption technology"
+      },
+      {
+        "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+        "raw": "Pakistan asks Netflix to block Indian content in tit-for-tat move The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+        "published": "Tue, 01 De",
+        "source": "国际新闻",
+        "summary": "Pakistan asks Netflix to block Indian content in tit-for-tat move"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "raw": "India leads Soket’s $27M round after VCs balked at its AI model ambitions Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+        "published": "Tue, 01 De",
+        "source": "科技",
+        "summary": "India leads Soket’s $27M round after VCs balked at its AI model ambitions"
+      },
+      {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "raw": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+        "published": "Tue, 01 De",
+        "source": "科技",
+        "summary": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
+      },
+      {
+        "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+        "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+        "raw": "Eight Sleep offers free replacements after update disables some of its older devices Multiple Eight Sleep users reported this month that their devices have been bricked.",
+        "published": "Tue, 01 De",
+        "source": "科技",
+        "summary": "Eight Sleep offers free replacements after update disables some of its older devices"
+      },
+      {
+        "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+        "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+        "raw": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.” ",
+        "published": "Tue, 01 De",
+        "source": "科技",
+        "summary": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups"
+      },
+      {
+        "title": "Allstate’s tech outage enters second week as some systems come back online",
+        "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+        "raw": "Allstate’s tech outage enters second week as some systems come back online Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+        "published": "Mon, 30 No",
+        "source": "科技",
+        "summary": "Allstate’s tech outage enters second week as some systems come back online"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
+        "raw": "Options Traders Doubt Dollar’s Rally Will Last Much Longer Options traders are growing skeptical about the dollar’s strength and strategists are questioning how much further the currency can climb as expectations for Federal Reserve interest-rate hikes mount.",
+        "published": "Tue, 01 De",
+        "source": "国际财经",
+        "summary": "Options Traders Doubt Dollar’s Rally Will Last Much Longer"
+      },
+      {
+        "title": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+        "raw": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO Africa’s richest man kicked off the block-buster listing of his $48 billion refinery by announcing a special dividend of about $1.5 billion upon the continent’s biggest initial public offering to date.",
+        "published": "Tue, 01 De",
+        "source": "国际财经",
+        "summary": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO"
+      },
+      {
+        "title": "Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash",
+        "raw": "Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash Tata Steel Ltd. may accept staggered payments from APL Apollo Tubes Ltd. for specialty businesses it is selling to the group, part of an effort to placate investors as it attempts to take over its smaller rival.",
+        "published": "Tue, 01 De",
+        "source": "国际财经",
+        "summary": "Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash"
+      },
+      {
+        "title": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+        "raw": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap A rebound in technology stocks is proceeding at a slower pace after two days of strong gains, with higher oil prices and bond yields tempering appetite for risk.",
+        "published": "Mon, 30 No",
+        "source": "国际财经",
+        "summary": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap"
+      },
+      {
+        "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout",
+        "raw": "China Warned Funds Against Heavy Selling After Stock Market Rout Chinese officials warned quants, insurers and other asset managers to avoid heavy selling of stocks in recent weeks as part of an attempt to prop up the battered market, people familiar with the matter said.",
+        "published": "Tue, 01 De",
+        "source": "国际财经",
+        "summary": "China Warned Funds Against Heavy Selling After Stock Market Rout"
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "raw": "India leads Soket’s $27M round after VCs balked at its AI model ambitions Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+        "published": "Tue, 01 De",
+        "source": "全球AI",
+        "summary": "India leads Soket’s $27M round after VCs balked at its AI model ambitions"
+      },
+      {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "raw": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+        "published": "Tue, 01 De",
+        "source": "全球AI",
+        "summary": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst"
+      },
+      {
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "raw": "OpenAI echoes Anthropic’s call to pace AI, minus the details A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "published": "Mon, 30 No",
+        "source": "全球AI",
+        "summary": "OpenAI echoes Anthropic’s call to pace AI, minus the details"
+      },
+      {
+        "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "raw": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future. OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. ",
+        "published": "Mon, 30 No",
+        "source": "全球AI",
+        "summary": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future."
+      },
+      {
+        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "raw": "New AI-driven chemistry discovery points the way to ‘alien science’ Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+        "published": "Mon, 30 No",
+        "source": "全球AI",
+        "summary": "New AI-driven chemistry discovery points the way to ‘alien science’"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+        "raw": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage \nOn 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
+        "published": "Wed, 25 No",
+        "source": "全球机器人",
+        "summary": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
+      },
+      {
+        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "raw": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, SANTA CLARA, CAEnjoy",
+        "published": "Fri, 20 No",
+        "source": "全球机器人",
+        "summary": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
+      },
+      {
+        "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+        "url": "https://spectrum.ieee.org/telesurgery-stroke",
+        "raw": "Can Robots Bring Stroke Surgery to Remote Hospitals? \nI am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracki",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "Can Robots Bring Stroke Surgery to Remote Hospitals?"
+      },
+      {
+        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+        "raw": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace? \nThis article is brought to you by VicOne.VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?"
+      },
+      {
+        "title": "Why Skydio Built a Lopsided Drone",
+        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+        "raw": "Why Skydio Built a Lopsided Drone \nSkydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made, this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers, instead focusing on drone platforms for p",
+        "published": "Sun, 15 No",
+        "source": "全球机器人",
+        "summary": "Why Skydio Built a Lopsided Drone"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "fx-shyla/ProjectGTAC",
+        "url": "https://github.com/fx-shyla/ProjectGTAC",
+        "raw": "fx-shyla/ProjectGTAC: The most advanced GTA VI PC Port Stars:341 Language:None",
+        "stars": 341,
+        "published": "2026-12-01",
+        "summary": "fx-shyla/ProjectGTAC"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "theNetworkChuck/the-burrow",
+        "url": "https://github.com/theNetworkChuck/the-burrow",
+        "raw": "theNetworkChuck/the-burrow: A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. Stars:57 Language:TypeScript",
+        "stars": 57,
+        "published": "2026-12-01",
+        "summary": "theNetworkChuck/the-burrow"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "DriverRegister/Best-RobRun-Cheat",
+        "url": "https://github.com/DriverRegister/Best-RobRun-Cheat",
+        "raw": "DriverRegister/Best-RobRun-Cheat: RobRun Tools Tutorial: Getting Started with Rob Run Tool Stars:57 Language:None",
+        "stars": 57,
+        "published": "2026-12-01",
+        "summary": "DriverRegister/Best-RobRun-Cheat"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu",
+        "url": "https://github.com/alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu",
+        "raw": "alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu: The Newest Rob Run Mod Menu 2026. Too many features Stars:52 Language:None",
+        "stars": 52,
+        "published": "2026-12-01",
+        "summary": "alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "JohnyLarper/Rob-Run-Cheats-2026",
+        "url": "https://github.com/JohnyLarper/Rob-Run-Cheats-2026",
+        "raw": "JohnyLarper/Rob-Run-Cheats-2026: The Latest Rob Run Cheat 2026 (UNDETECTED BYPASS) Stars:46 Language:None",
+        "stars": 46,
+        "published": "2026-12-01",
+        "summary": "JohnyLarper/Rob-Run-Cheats-2026"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "uplandmiller/claude-code-cli-studio-x64",
+        "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+        "raw": "uplandmiller/claude-code-cli-studio-x64: Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+        "stars": 509,
+        "published": "2026-11-30",
+        "summary": "uplandmiller/claude-code-cli-studio-x64"
+      },
+      {
+        "source": "GitHub",
+        "title": "demir02dz/claude-code-cli",
+        "url": "https://github.com/demir02dz/claude-code-cli",
+        "raw": "demir02dz/claude-code-cli: Claude Code CLI: command-line client with a no-cost tier, scoped feature set",
+        "stars": 211,
+        "published": "2026-11-26",
+        "summary": "demir02dz/claude-code-cli"
+      },
+      {
+        "source": "GitHub",
+        "title": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "raw": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "stars": 4334,
+        "published": "2026-11-25",
+        "summary": "nexu-io/opengame"
+      },
+      {
+        "source": "GitHub Issue",
+        "title": "[newsletter] Épingler la version de Claude Code installée par npm dans le workflow",
+        "url": "https://github.com/menckley/audit-repos/issues/70",
+        "raw": "[newsletter] Épingler la version de Claude Code installée par npm dans le workflow **Repo :** [menckley/newsletter](https://github.com/menckley/newsletter) · **Catégorie :** Maintenance · **Type :** dependances · **Priorité :** moyenne · **Effort :** S\n\n### Constat\n\n`newsletter.yml` exécute `npm install -g @anthropic-ai/claude-code` sans version : chaque run planifié installe la d",
+        "stars": 0,
+        "published": "2026-12-01",
+        "summary": "[newsletter] Épingler la version de Claude Code installée par npm dans le workflow"
+      },
+      {
+        "source": "GitHub",
+        "title": "GGarces36/ai-coding-agent-tool",
+        "url": "https://github.com/GGarces36/ai-coding-agent-tool",
+        "raw": "GGarces36/ai-coding-agent-tool: AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling",
+        "stars": 210,
+        "published": "2026-11-26",
+        "summary": "GGarces36/ai-coding-agent-tool"
+      }
+    ]
+  }
+}
