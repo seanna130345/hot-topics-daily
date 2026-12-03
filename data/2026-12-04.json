@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-04 05:03",
+  "gold": {
+    "price": 806.582989052679,
+    "change": 18.714421206616635,
+    "change_pct": 2.375322734067131
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "raw": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling,  his extramarital affair with an alleged Chinese spy, and national security concerns.",
+        "published": "Thu, 03 De",
+        "source": "国际新闻",
+        "summary": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
+      },
+      {
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "raw": "Tech companies issue urgent call for advanced security over AI threat Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+        "published": "Thu, 03 De",
+        "source": "国际新闻",
+        "summary": "Tech companies issue urgent call for advanced security over AI threat"
+      },
+      {
+        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+        "raw": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+        "published": "Thu, 03 De",
+        "source": "国际新闻",
+        "summary": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+      },
+      {
+        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+        "raw": "Ethiopia backs plans for Prime Minister Abiy to become president Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+        "published": "Thu, 03 De",
+        "source": "国际新闻",
+        "summary": "Ethiopia backs plans for Prime Minister Abiy to become president"
+      },
+      {
+        "title": "China seeks to regulate relationships between humans and robots",
+        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "raw": "China seeks to regulate relationships between humans and robots The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "published": "Thu, 03 De",
+        "source": "国际新闻",
+        "summary": "China seeks to regulate relationships between humans and robots"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "raw": "The most important indicator in AI hasn’t turned red yet Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
+        "published": "Thu, 03 De",
+        "source": "科技",
+        "summary": "The most important indicator in AI hasn’t turned red yet"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+        "raw": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "published": "Thu, 03 De",
+        "source": "科技",
+        "summary": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+      },
+      {
+        "title": "YouTube TV’s base plan price is increasing by $7",
+        "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+        "raw": "YouTube TV’s base plan price is increasing by $7 The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+        "published": "Thu, 03 De",
+        "source": "科技",
+        "summary": "YouTube TV’s base plan price is increasing by $7"
+      },
+      {
+        "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+        "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+        "raw": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+        "published": "Thu, 03 De",
+        "source": "科技",
+        "summary": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
+      },
+      {
+        "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+        "raw": "Google’s newest app is a collaborative game builder, Pillowfort Pillowfort will be available users aged 18 and above at launch",
+        "published": "Thu, 03 De",
+        "source": "科技",
+        "summary": "Google’s newest app is a collaborative game builder, Pillowfort"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 3",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+        "raw": "Latest Oil Market News and Analysis for Dec. 3 Oil fell, after two days of gains, as traders booked profits in thin trading and assessed the latest clashes between the US and Iran over the Strait of Hormuz.",
+        "published": "Wed, 02 De",
+        "source": "国际财经",
+        "summary": "Latest Oil Market News and Analysis for Dec. 3"
+      },
+      {
+        "title": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+        "raw": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap Volatility gripped Wall Street as Nvidia Corp. whipsawed and warnings that quantum computing may put internet security at risk ignited a selloff in cryptocurrencies.",
+        "published": "Wed, 02 De",
+        "source": "国际财经",
+        "summary": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap"
+      },
+      {
+        "title": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
+        "raw": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split New Zealand’s battered dollar is deepening an economic divide, with farmers and tourism operators thriving while urban businesses and consumers struggle with rising costs. It’s a reversal of a pattern in recent decades, when big cities largely prospered while regional economies lagged.",
+        "published": "Thu, 03 De",
+        "source": "国际财经",
+        "summary": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split"
+      },
+      {
+        "title": "Here’s What BlackRock Wants Its First ETIFs to Look Like",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
+        "raw": "Here’s What BlackRock Wants Its First ETIFs to Look Like The proposed vehicles underscore the firm’s ambitions for a model that, if approved, could open a new front in Wall Street’s push to bring private assets to retail investors",
+        "published": "Thu, 03 De",
+        "source": "国际财经",
+        "summary": "Here’s What BlackRock Wants Its First ETIFs to Look Like"
+      },
+      {
+        "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
+        "raw": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions Kalshi Inc. is delaying the start of a new market for futures tied to US inflation as it seeks to onboard more institutional investors before the launch.",
+        "published": "Thu, 03 De",
+        "source": "国际财经",
+        "summary": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions"
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "The most important indicator in AI hasn’t turned red yet",
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "raw": "The most important indicator in AI hasn’t turned red yet Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "The most important indicator in AI hasn’t turned red yet"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+        "raw": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+      },
+      {
+        "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+        "raw": "‘The board did not ask me to leave,’ Jensen Huang says Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "‘The board did not ask me to leave,’ Jensen Huang says"
+      },
+      {
+        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "raw": "Huang explains why Nvidia banned Megaspeed in June 2025 Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "Huang explains why Nvidia banned Megaspeed in June 2025"
+      },
+      {
+        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "raw": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Aikido's revenue has grown 400% in 10 months to about $100 million.",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+        "raw": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage \nOn 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
+        "published": "Wed, 25 No",
+        "source": "全球机器人",
+        "summary": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
+      },
+      {
+        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "raw": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, SANTA CLARA, CAEnjoy",
+        "published": "Fri, 20 No",
+        "source": "全球机器人",
+        "summary": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
+      },
+      {
+        "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+        "url": "https://spectrum.ieee.org/telesurgery-stroke",
+        "raw": "Can Robots Bring Stroke Surgery to Remote Hospitals? \nI am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracki",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "Can Robots Bring Stroke Surgery to Remote Hospitals?"
+      },
+      {
+        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+        "raw": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace? \nThis article is brought to you by VicOne.VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?"
+      },
+      {
+        "title": "Why Skydio Built a Lopsided Drone",
+        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
+        "raw": "Why Skydio Built a Lopsided Drone \nSkydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made, this is a company that makes very cool stuff. Sadly, Skydio no longer makes cool stuff for consumers, instead focusing on drone platforms for p",
+        "published": "Sun, 15 No",
+        "source": "全球机器人",
+        "summary": "Why Skydio Built a Lopsided Drone"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "RX-003/g1-multiline-research",
+        "url": "https://github.com/RX-003/g1-multiline-research",
+        "raw": "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单 Stars:283 Language:Shell",
+        "stars": 283,
+        "published": "2026-12-03",
+        "summary": "RX-003/g1-multiline-research"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "MiniMax-AI/MiniMax-M4",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "raw": "MiniMax-AI/MiniMax-M4: None Stars:272 Language:None",
+        "stars": 272,
+        "published": "2026-12-03",
+        "summary": "MiniMax-AI/MiniMax-M4"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "GTA-VI-Port-Download/.github",
+        "url": "https://github.com/GTA-VI-Port-Download/.github",
+        "raw": "GTA-VI-Port-Download/.github: Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld. Stars:184 Language:None",
+        "stars": 184,
+        "published": "2026-12-03",
+        "summary": "GTA-VI-Port-Download/.github"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "KeyStormFluctuate/PClabs",
+        "url": "https://github.com/KeyStormFluctuate/PClabs",
+        "raw": "KeyStormFluctuate/PClabs: None Stars:167 Language:Python",
+        "stars": 167,
+        "published": "2026-12-03",
+        "summary": "KeyStormFluctuate/PClabs"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "qubitsolana/solanaqubit",
+        "url": "https://github.com/qubitsolana/solanaqubit",
+        "raw": "qubitsolana/solanaqubit: Solana Qubit payment backend, protected vault programs, and client SDK. Stars:148 Language:TypeScript",
+        "stars": 148,
+        "published": "2026-12-03",
+        "summary": "qubitsolana/solanaqubit"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "xuliang2024/wechat-notify-agent",
+        "url": "https://github.com/xuliang2024/wechat-notify-agent",
+        "raw": "xuliang2024/wechat-notify-agent: 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "stars": 258,
+        "published": "2026-11-30",
+        "summary": "xuliang2024/wechat-notify-agent"
+      },
+      {
+        "source": "GitHub",
+        "title": "xintu1314/screenbench",
+        "url": "https://github.com/xintu1314/screenbench",
+        "raw": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+        "stars": 203,
+        "published": "2026-11-30",
+        "summary": "xintu1314/screenbench"
+      },
+      {
+        "source": "GitHub",
+        "title": "Mingo07-dev/Clean_your_phone",
+        "url": "https://github.com/Mingo07-dev/Clean_your_phone",
+        "raw": "Mingo07-dev/Clean_your_phone: 🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+        "stars": 146,
+        "published": "2026-11-29",
+        "summary": "Mingo07-dev/Clean_your_phone"
+      },
+      {
+        "source": "GitHub",
+        "title": "jasonc00person/claude-copy-style",
+        "url": "https://github.com/jasonc00person/claude-copy-style",
+        "raw": "jasonc00person/claude-copy-style: Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+        "stars": 125,
+        "published": "2026-11-27",
+        "summary": "jasonc00person/claude-copy-style"
+      },
+      {
+        "source": "GitHub",
+        "title": "cjakey188-sketch/CCMonitor",
+        "url": "https://github.com/cjakey188-sketch/CCMonitor",
+        "raw": "cjakey188-sketch/CCMonitor: 面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and process kill-switch for Claude Code CLI.",
+        "stars": 108,
+        "published": "2026-12-01",
+        "summary": "cjakey188-sketch/CCMonitor"
+      }
+    ]
+  }
+}
