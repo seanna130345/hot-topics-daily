@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-04 05:03",
+  "date": "2026-12-04 18:43",
   "gold": {
-    "price": 806.582989052679,
-    "change": 18.714421206616635,
-    "change_pct": 2.375322734067131
+    "price": 785.5053617760059,
+    "change": -21.72801935473501,
+    "change_pct": -2.6916651197326913
   },
   "sections": {
     "world_news": [
       {
-        "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+        "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "raw": "Five dead in serious incident at Russian nuclear centre, officials say A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern. ",
+        "published": "Fri, 04 De",
+        "source": "国际新闻",
+        "summary": "Five dead in serious incident at Russian nuclear centre, officials say"
+      },
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "raw": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling,  his extramarital affair with an alleged Chinese spy, and national security concerns.",
-        "published": "Thu, 03 De",
+        "raw": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+        "published": "Fri, 04 De",
         "source": "国际新闻",
-        "summary": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
+        "summary": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
       },
       {
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
-        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-        "raw": "Tech companies issue urgent call for advanced security over AI threat Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-        "published": "Thu, 03 De",
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+        "raw": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+        "published": "Fri, 04 De",
         "source": "国际新闻",
-        "summary": "Tech companies issue urgent call for advanced security over AI threat"
+        "summary": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder"
       },
       {
-        "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-        "raw": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-        "published": "Thu, 03 De",
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "raw": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+        "published": "Fri, 04 De",
         "source": "国际新闻",
-        "summary": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack"
+        "summary": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms"
       },
       {
-        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-        "raw": "Ethiopia backs plans for Prime Minister Abiy to become president Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-        "published": "Thu, 03 De",
+        "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+        "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+        "raw": "Exiled opposition leader Edmundo González returns to Venezuela He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+        "published": "Fri, 04 De",
         "source": "国际新闻",
-        "summary": "Ethiopia backs plans for Prime Minister Abiy to become president"
-      },
-      {
-        "title": "China seeks to regulate relationships between humans and robots",
-        "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-        "raw": "China seeks to regulate relationships between humans and robots The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-        "published": "Thu, 03 De",
-        "source": "国际新闻",
-        "summary": "China seeks to regulate relationships between humans and robots"
+        "summary": "Exiled opposition leader Edmundo González returns to Venezuela"
       }
     ],
     "china_news": [
@@ -92,89 +92,113 @@
     ],
     "tech_news": [
       {
-        "title": "The most important indicator in AI hasn’t turned red yet",
-        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-        "raw": "The most important indicator in AI hasn’t turned red yet Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
-        "published": "Thu, 03 De",
+        "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+        "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+        "raw": "A former textile factory in Lithuania aims to become Europe’s largest tech campus Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+        "published": "Fri, 04 De",
         "source": "科技",
-        "summary": "The most important indicator in AI hasn’t turned red yet"
+        "summary": "A former textile factory in Lithuania aims to become Europe’s largest tech campus"
       },
       {
-        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-        "raw": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-        "published": "Thu, 03 De",
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "raw": "T. Rowe Price raises $880M for late-stage startups T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+        "published": "Fri, 04 De",
         "source": "科技",
-        "summary": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+        "summary": "T. Rowe Price raises $880M for late-stage startups"
       },
       {
-        "title": "YouTube TV’s base plan price is increasing by $7",
-        "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-        "raw": "YouTube TV’s base plan price is increasing by $7 The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-        "published": "Thu, 03 De",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "raw": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "published": "Fri, 04 De",
         "source": "科技",
-        "summary": "YouTube TV’s base plan price is increasing by $7"
+        "summary": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
       },
       {
-        "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-        "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-        "raw": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-        "published": "Thu, 03 De",
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "raw": "Jensen Huang lied to Congress and should be prosecuted, Warren says The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "published": "Fri, 04 De",
         "source": "科技",
-        "summary": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
+        "summary": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
       },
       {
-        "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-        "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-        "raw": "Google’s newest app is a collaborative game builder, Pillowfort Pillowfort will be available users aged 18 and above at launch",
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "raw": "Inference startup Baseten raises $3B at $30B valuation This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
         "published": "Thu, 03 De",
         "source": "科技",
-        "summary": "Google’s newest app is a collaborative game builder, Pillowfort"
+        "summary": "Inference startup Baseten raises $3B at $30B valuation"
       }
     ],
     "finance_news": [
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 3",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
-        "raw": "Latest Oil Market News and Analysis for Dec. 3 Oil fell, after two days of gains, as traders booked profits in thin trading and assessed the latest clashes between the US and Iran over the Strait of Hormuz.",
-        "published": "Wed, 02 De",
+        "title": "Brasília em Off",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-04/brasilia-em-off-video",
+        "raw": "Brasília em Off Martha Beck conta sobre o cálculo de Lula para a escolha de Trabuco. Edição de Rafaela Duarte. \n\n (Source: Bloomberg)",
+        "published": "Fri, 04 De",
         "source": "国际财经",
-        "summary": "Latest Oil Market News and Analysis for Dec. 3"
+        "summary": "Brasília em Off"
       },
       {
-        "title": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-        "raw": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap Volatility gripped Wall Street as Nvidia Corp. whipsawed and warnings that quantum computing may put internet security at risk ignited a selloff in cryptocurrencies.",
-        "published": "Wed, 02 De",
+        "title": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+        "raw": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility in the bond market that would force traders to reassess their Federal Reserve expectations for 2027.",
+        "published": "Fri, 04 De",
         "source": "国际财经",
-        "summary": "S&P 500 Churns on Bitcoin Selloff as Nvidia Falls: Markets Wrap"
+        "summary": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path"
       },
       {
-        "title": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
-        "raw": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split New Zealand’s battered dollar is deepening an economic divide, with farmers and tourism operators thriving while urban businesses and consumers struggle with rising costs. It’s a reversal of a pattern in recent decades, when big cities largely prospered while regional economies lagged.",
-        "published": "Thu, 03 De",
+        "title": "How 23/5 Stock Market Trading Could Reshape Financial Markets",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets",
+        "raw": "How 23/5 Stock Market Trading Could Reshape Financial Markets For years, an overwhelming share of trading in US stocks happened on the big exchanges during daytime market hours. Powerhouses like the New York Stock Exchange and Nasdaq Inc. offered after-hours trading sessions, but activity was generally light.",
+        "published": "Fri, 04 De",
         "source": "国际财经",
-        "summary": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split"
+        "summary": "How 23/5 Stock Market Trading Could Reshape Financial Markets"
       },
       {
-        "title": "Here’s What BlackRock Wants Its First ETIFs to Look Like",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
-        "raw": "Here’s What BlackRock Wants Its First ETIFs to Look Like The proposed vehicles underscore the firm’s ambitions for a model that, if approved, could open a new front in Wall Street’s push to bring private assets to retail investors",
-        "published": "Thu, 03 De",
+        "title": "Bridgewater China Mulls New Tools as Macro Funds Post Losses",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+        "raw": "Bridgewater China Mulls New Tools as Macro Funds Post Losses Bridgewater Associates’ China arm is developing new trading tools to boost returns after joining other macro hedge funds in the country in slipping to an annual loss near the end of a volatile 2026.",
+        "published": "Fri, 04 De",
         "source": "国际财经",
-        "summary": "Here’s What BlackRock Wants Its First ETIFs to Look Like"
+        "summary": "Bridgewater China Mulls New Tools as Macro Funds Post Losses"
       },
       {
-        "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
-        "raw": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions Kalshi Inc. is delaying the start of a new market for futures tied to US inflation as it seeks to onboard more institutional investors before the launch.",
-        "published": "Thu, 03 De",
+        "title": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-04/brand-s-trial-reveals-lack-of-progress-since-metoo-video",
+        "raw": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo “It was like the bad old days.”\n\nLeading UK lawyer Helena Kennedy says Russell Brand’s trial reveals how little has changed since the Harvey Weinstein revelations and MeToo movement.\n (Source: Bloomberg)",
+        "published": "Fri, 04 De",
         "source": "国际财经",
-        "summary": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions"
+        "summary": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo"
       }
     ],
     "ai_news": [
+      {
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "raw": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+        "published": "Fri, 04 De",
+        "source": "全球AI",
+        "summary": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+      },
+      {
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "raw": "Jensen Huang lied to Congress and should be prosecuted, Warren says The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+        "published": "Fri, 04 De",
+        "source": "全球AI",
+        "summary": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+      },
+      {
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "raw": "Vibe-coding startups look to advertising for growth, but spam risks loom Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+        "published": "Thu, 03 De",
+        "source": "全球AI",
+        "summary": "Vibe-coding startups look to advertising for growth, but spam risks loom"
+      },
       {
         "title": "The most important indicator in AI hasn’t turned red yet",
         "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
@@ -190,30 +214,6 @@
         "published": "Thu, 03 De",
         "source": "全球AI",
         "summary": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
-      },
-      {
-        "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-        "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-        "raw": "‘The board did not ask me to leave,’ Jensen Huang says Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-        "published": "Thu, 03 De",
-        "source": "全球AI",
-        "summary": "‘The board did not ask me to leave,’ Jensen Huang says"
-      },
-      {
-        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-        "raw": "Huang explains why Nvidia banned Megaspeed in June 2025 Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-        "published": "Thu, 03 De",
-        "source": "全球AI",
-        "summary": "Huang explains why Nvidia banned Megaspeed in June 2025"
-      },
-      {
-        "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-        "raw": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup Aikido's revenue has grown 400% in 10 months to about $100 million.",
-        "published": "Thu, 03 De",
-        "source": "全球AI",
-        "summary": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
       }
     ],
     "robot_news": [
@@ -261,57 +261,66 @@
     "github_trending": [
       {
         "source": "GitHub Trending",
-        "title": "RX-003/g1-multiline-research",
-        "url": "https://github.com/RX-003/g1-multiline-research",
-        "raw": "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单 Stars:283 Language:Shell",
-        "stars": 283,
-        "published": "2026-12-03",
-        "summary": "RX-003/g1-multiline-research"
+        "title": "AvalancheTurkey/Claude-BugHunter-Lite",
+        "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+        "raw": "AvalancheTurkey/Claude-BugHunter-Lite: Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs. Stars:210 Language:None",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "AvalancheTurkey/Claude-BugHunter-Lite"
       },
       {
         "source": "GitHub Trending",
-        "title": "MiniMax-AI/MiniMax-M4",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "raw": "MiniMax-AI/MiniMax-M4: None Stars:272 Language:None",
-        "stars": 272,
-        "published": "2026-12-03",
-        "summary": "MiniMax-AI/MiniMax-M4"
+        "title": "Spymcconnector/hyperframes-studio-plus",
+        "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+        "raw": "Spymcconnector/hyperframes-studio-plus: Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export. Stars:210 Language:None",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "Spymcconnector/hyperframes-studio-plus"
       },
       {
         "source": "GitHub Trending",
-        "title": "GTA-VI-Port-Download/.github",
-        "url": "https://github.com/GTA-VI-Port-Download/.github",
-        "raw": "GTA-VI-Port-Download/.github: Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld. Stars:184 Language:None",
-        "stars": 184,
-        "published": "2026-12-03",
-        "summary": "GTA-VI-Port-Download/.github"
+        "title": "scarletdonorhovel/kiri-agent-extended",
+        "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+        "raw": "scarletdonorhovel/kiri-agent-extended: Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build. Stars:210 Language:None",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "scarletdonorhovel/kiri-agent-extended"
       },
       {
         "source": "GitHub Trending",
-        "title": "KeyStormFluctuate/PClabs",
-        "url": "https://github.com/KeyStormFluctuate/PClabs",
-        "raw": "KeyStormFluctuate/PClabs: None Stars:167 Language:Python",
-        "stars": 167,
-        "published": "2026-12-03",
-        "summary": "KeyStormFluctuate/PClabs"
+        "title": "ForceCarpenterHearth/freellmapi-hub",
+        "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+        "raw": "ForceCarpenterHearth/freellmapi-hub: Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer. Stars:210 Language:None",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "ForceCarpenterHearth/freellmapi-hub"
       },
       {
         "source": "GitHub Trending",
-        "title": "qubitsolana/solanaqubit",
-        "url": "https://github.com/qubitsolana/solanaqubit",
-        "raw": "qubitsolana/solanaqubit: Solana Qubit payment backend, protected vault programs, and client SDK. Stars:148 Language:TypeScript",
-        "stars": 148,
-        "published": "2026-12-03",
-        "summary": "qubitsolana/solanaqubit"
+        "title": "CityChampionBoutique/orca-community",
+        "url": "https://github.com/CityChampionBoutique/orca-community",
+        "raw": "CityChampionBoutique/orca-community: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes. Stars:210 Language:None",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "CityChampionBoutique/orca-community"
       }
     ],
     "claude_code": [
+      {
+        "source": "GitHub Issue",
+        "title": "补齐 Claude Code Desktop 会话转录导入的 effort、延迟与完整度判定",
+        "url": "https://github.com/illusion-tech/agent-run-tracker/issues/11",
+        "raw": "补齐 Claude Code Desktop 会话转录导入的 effort、延迟与完整度判定 ### 环境\n\n- `harness_id`: `anthropic/claude-code/desktop`（入口形态 `desktop`），`harness_version`: `2.1.336`\n- 操作系统：Windows 11\n- `art` 0.2.1，适配器 `claude-code-0.2`\n- 关联验证单：illusion-tech/laneflow#1709\n\n### 遥测出口线索\n\nDesktop 版每个会话写一份本地会话转录 JSONL（`~/.claude/projects/<项目>/<session>.jsonl`）。`art ingest claude-code`",
+        "stars": 0,
+        "published": "2026-12-04",
+        "summary": "补齐 Claude Code Desktop 会话转录导入的 effort、延迟与完整度判定"
+      },
       {
         "source": "GitHub",
         "title": "xuliang2024/wechat-notify-agent",
         "url": "https://github.com/xuliang2024/wechat-notify-agent",
         "raw": "xuliang2024/wechat-notify-agent: 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
-        "stars": 258,
+        "stars": 294,
         "published": "2026-11-30",
         "summary": "xuliang2024/wechat-notify-agent"
       },
@@ -320,36 +329,27 @@
         "title": "xintu1314/screenbench",
         "url": "https://github.com/xintu1314/screenbench",
         "raw": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-        "stars": 203,
+        "stars": 217,
         "published": "2026-11-30",
         "summary": "xintu1314/screenbench"
       },
       {
         "source": "GitHub",
-        "title": "Mingo07-dev/Clean_your_phone",
-        "url": "https://github.com/Mingo07-dev/Clean_your_phone",
-        "raw": "Mingo07-dev/Clean_your_phone: 🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
-        "stars": 146,
-        "published": "2026-11-29",
-        "summary": "Mingo07-dev/Clean_your_phone"
+        "title": "CityChampionBoutique/orca-community",
+        "url": "https://github.com/CityChampionBoutique/orca-community",
+        "raw": "CityChampionBoutique/orca-community: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "CityChampionBoutique/orca-community"
       },
       {
         "source": "GitHub",
-        "title": "jasonc00person/claude-copy-style",
-        "url": "https://github.com/jasonc00person/claude-copy-style",
-        "raw": "jasonc00person/claude-copy-style: Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
-        "stars": 125,
-        "published": "2026-11-27",
-        "summary": "jasonc00person/claude-copy-style"
-      },
-      {
-        "source": "GitHub",
-        "title": "cjakey188-sketch/CCMonitor",
-        "url": "https://github.com/cjakey188-sketch/CCMonitor",
-        "raw": "cjakey188-sketch/CCMonitor: 面向 Claude Code CLI 开发者的原生防漏哨兵与 IP 纯净度检测面板（macOS Liquid Glass & Windows）| Native anti-leak sentinel, IP     purity & STUN/DNS audit, and process kill-switch for Claude Code CLI.",
-        "stars": 108,
-        "published": "2026-12-01",
-        "summary": "cjakey188-sketch/CCMonitor"
+        "title": "AvalancheTurkey/Claude-BugHunter-Lite",
+        "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+        "raw": "AvalancheTurkey/Claude-BugHunter-Lite: Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
+        "stars": 210,
+        "published": "2026-12-04",
+        "summary": "AvalancheTurkey/Claude-BugHunter-Lite"
       }
     ]
   }
