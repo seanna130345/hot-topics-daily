@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-06 10:30",
+  "gold": {
+    "price": 809.4621132669956,
+    "change": 2.6530621955728293,
+    "change_pct": 0.3288339653663562
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "raw": "US military executes Fort Hood attacker by firing squad The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "published": "Sat, 05 De",
+        "source": "国际新闻",
+        "summary": "US military executes Fort Hood attacker by firing squad"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "raw": "Three foreigners among eight killed in militant attack on Pakistan mine Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "published": "Sat, 05 De",
+        "source": "国际新闻",
+        "summary": "Three foreigners among eight killed in militant attack on Pakistan mine"
+      },
+      {
+        "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "raw": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+        "published": "Sat, 05 De",
+        "source": "国际新闻",
+        "summary": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
+      },
+      {
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+        "raw": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+        "published": "Sat, 05 De",
+        "source": "国际新闻",
+        "summary": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
+      },
+      {
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "raw": "Pilot rescued after US fighter jet downed in Strait of Hormuz Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "published": "Sat, 05 De",
+        "source": "国际新闻",
+        "summary": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "raw": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "published": "Sat, 05 De",
+        "source": "科技",
+        "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "raw": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "published": "Sat, 05 De",
+        "source": "科技",
+        "summary": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+      },
+      {
+        "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+        "raw": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors. ",
+        "published": "Sat, 05 De",
+        "source": "科技",
+        "summary": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package"
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "raw": "Jensen Huang does not recall Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "published": "Sat, 05 De",
+        "source": "科技",
+        "summary": "Jensen Huang does not recall"
+      },
+      {
+        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+        "raw": "Pebble’s $75 ring puts AI agents at your fingertips Pebble's Index 01 can take good notes and reminders, even if you don't use AI. ",
+        "published": "Sat, 05 De",
+        "source": "科技",
+        "summary": "Pebble’s $75 ring puts AI agents at your fingertips"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+        "raw": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
+        "published": "Sun, 06 De",
+        "source": "国际财经",
+        "summary": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know"
+      },
+      {
+        "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+        "raw": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
+        "published": "Sun, 06 De",
+        "source": "国际财经",
+        "summary": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says"
+      },
+      {
+        "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+        "raw": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+        "published": "Sun, 06 De",
+        "source": "国际财经",
+        "summary": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal"
+      },
+      {
+        "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+        "raw": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+        "published": "Sat, 05 De",
+        "source": "国际财经",
+        "summary": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign"
+      },
+      {
+        "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors  ",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+        "raw": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors   After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+        "published": "Sat, 05 De",
+        "source": "国际财经",
+        "summary": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors  "
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "raw": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "published": "Sat, 05 De",
+        "source": "全球AI",
+        "summary": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "raw": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "published": "Sat, 05 De",
+        "source": "全球AI",
+        "summary": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "raw": "Jensen Huang does not recall Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "published": "Sat, 05 De",
+        "source": "全球AI",
+        "summary": "Jensen Huang does not recall"
+      },
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "raw": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"\n",
+        "published": "Sat, 05 De",
+        "source": "全球AI",
+        "summary": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+      },
+      {
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "raw": "OpenAI’s annualized revenue reportedly hovers at $50B Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "published": "Sat, 05 De",
+        "source": "全球AI",
+        "summary": "OpenAI’s annualized revenue reportedly hovers at $50B"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "Video Friday: The Robot You’ll Want to Hug",
+        "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "raw": "Video Friday: The Robot You’ll Want to Hug \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, SANTA CLARA, CAEnjoy",
+        "published": "Fri, 04 De",
+        "source": "全球机器人",
+        "summary": "Video Friday: The Robot You’ll Want to Hug"
+      },
+      {
+        "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+        "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+        "raw": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage \nOn 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a m",
+        "published": "Wed, 25 No",
+        "source": "全球机器人",
+        "summary": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage"
+      },
+      {
+        "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
+        "url": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
+        "raw": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.Humanoids 2026: 6–9 December 2026, SANTA CLARA, CAEnjoy",
+        "published": "Fri, 20 No",
+        "source": "全球机器人",
+        "summary": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces"
+      },
+      {
+        "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
+        "url": "https://spectrum.ieee.org/telesurgery-stroke",
+        "raw": "Can Robots Bring Stroke Surgery to Remote Hospitals? \nI am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a catheter up through the patient’s blood vessels. I head for what I believe to be the brain, tracki",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "Can Robots Bring Stroke Surgery to Remote Hospitals?"
+      },
+      {
+        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+        "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+        "raw": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace? \nThis article is brought to you by VicOne.VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA, and Meta, among others",
+        "published": "Mon, 16 No",
+        "source": "全球机器人",
+        "summary": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "galaxy-fortnite/GalaxySwapper-Fortnite",
+        "url": "https://github.com/galaxy-fortnite/GalaxySwapper-Fortnite",
+        "raw": "galaxy-fortnite/GalaxySwapper-Fortnite: Organize your Fortnite cosmetic collection in one place. Browse skins, backblings, emotes, pickaxes, gliders, and more through a modern interface with convenient search and preset management. Stars:40 Language:JavaScript",
+        "stars": 40,
+        "published": "2026-12-06",
+        "summary": "galaxy-fortnite/GalaxySwapper-Fortnite"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "Toothulcompact/Flux-Local-Ai-Portable",
+        "url": "https://github.com/Toothulcompact/Flux-Local-Ai-Portable",
+        "raw": "Toothulcompact/Flux-Local-Ai-Portable: Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management. Stars:8 Language:None",
+        "stars": 8,
+        "published": "2026-12-06",
+        "summary": "Toothulcompact/Flux-Local-Ai-Portable"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "Colorsuihaul/Atlasos-Playbook-Windows-Setup",
+        "url": "https://github.com/Colorsuihaul/Atlasos-Playbook-Windows-Setup",
+        "raw": "Colorsuihaul/Atlasos-Playbook-Windows-Setup: Atlasos Playbook Setup offers a Windows x64 package with local profiles, optional backups, and configurable access controls. Stars:8 Language:None",
+        "stars": 8,
+        "published": "2026-12-06",
+        "summary": "Colorsuihaul/Atlasos-Playbook-Windows-Setup"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "TopDeliverer/Flux-Local-Ai-Windows",
+        "url": "https://github.com/TopDeliverer/Flux-Local-Ai-Windows",
+        "raw": "TopDeliverer/Flux-Local-Ai-Windows: Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles. Stars:8 Language:None",
+        "stars": 8,
+        "published": "2026-12-06",
+        "summary": "TopDeliverer/Flux-Local-Ai-Windows"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "AnalogLouseLodge/Electron-Roblox-Executor-Windows",
+        "url": "https://github.com/AnalogLouseLodge/Electron-Roblox-Executor-Windows",
+        "raw": "AnalogLouseLodge/Electron-Roblox-Executor-Windows: Electron Roblox Executor is a Windows x64 Roblox utility with a portable package, local settings, remappable hotkeys, and an optional overlay. Stars:8 Language:None",
+        "stars": 8,
+        "published": "2026-12-06",
+        "summary": "AnalogLouseLodge/Electron-Roblox-Executor-Windows"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "xuliang2024/wechat-notify-agent",
+        "url": "https://github.com/xuliang2024/wechat-notify-agent",
+        "raw": "xuliang2024/wechat-notify-agent: 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "stars": 505,
+        "published": "2026-11-30",
+        "summary": "xuliang2024/wechat-notify-agent"
+      },
+      {
+        "source": "GitHub",
+        "title": "xintu1314/screenbench",
+        "url": "https://github.com/xintu1314/screenbench",
+        "raw": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+        "stars": 252,
+        "published": "2026-11-30",
+        "summary": "xintu1314/screenbench"
+      },
+      {
+        "source": "GitHub",
+        "title": "CityChampionBoutique/orca-community",
+        "url": "https://github.com/CityChampionBoutique/orca-community",
+        "raw": "CityChampionBoutique/orca-community: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+        "stars": 209,
+        "published": "2026-12-04",
+        "summary": "CityChampionBoutique/orca-community"
+      },
+      {
+        "source": "GitHub",
+        "title": "AvalancheTurkey/Claude-BugHunter-Lite",
+        "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+        "raw": "AvalancheTurkey/Claude-BugHunter-Lite: Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
+        "stars": 209,
+        "published": "2026-12-04",
+        "summary": "AvalancheTurkey/Claude-BugHunter-Lite"
+      },
+      {
+        "source": "GitHub",
+        "title": "Beingmogutter/t3code-extended",
+        "url": "https://github.com/Beingmogutter/t3code-extended",
+        "raw": "Beingmogutter/t3code-extended: Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.",
+        "stars": 208,
+        "published": "2026-12-04",
+        "summary": "Beingmogutter/t3code-extended"
+      }
+    ]
+  }
+}
