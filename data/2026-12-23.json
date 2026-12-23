@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-23 09:31",
+  "gold": {
+    "price": 779.6095934541129,
+    "change": 1.854211262398053,
+    "change_pct": 0.23840545560390533
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "raw": "Trump confirms deal to sell historic property near White House to his library foundation Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "published": "Wed, 23 De",
+        "source": "国际新闻",
+        "summary": "Trump confirms deal to sell historic property near White House to his library foundation"
+      },
+      {
+        "title": "SpaceX makes historic double catch of Starship rocket",
+        "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+        "raw": "SpaceX makes historic double catch of Starship rocket The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "published": "Tue, 22 De",
+        "source": "国际新闻",
+        "summary": "SpaceX makes historic double catch of Starship rocket"
+      },
+      {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+        "raw": "What we know about Ukraine's new ballistic missile President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "published": "Tue, 22 De",
+        "source": "国际新闻",
+        "summary": "What we know about Ukraine's new ballistic missile"
+      },
+      {
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "raw": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "published": "Tue, 22 De",
+        "source": "国际新闻",
+        "summary": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire"
+      },
+      {
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "raw": "Six members of Maradona's medical team guilty of contributing to his death Maradona died while recovering at home from brain surgery to remove a blood clot. \n\n",
+        "published": "Tue, 22 De",
+        "source": "国际新闻",
+        "summary": "Six members of Maradona's medical team guilty of contributing to his death"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "raw": "Friend’s AI pendant now does errands — for a whopping $999 a month The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
+        "published": "Tue, 22 De",
+        "source": "科技",
+        "summary": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "raw": "AI agents are asking questions about their consciousness AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "published": "Tue, 22 De",
+        "source": "科技",
+        "summary": "AI agents are asking questions about their consciousness"
+      },
+      {
+        "title": "SpaceX recovered Starship and its booster together for the first time",
+        "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+        "raw": "SpaceX recovered Starship and its booster together for the first time SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time. ",
+        "published": "Tue, 22 De",
+        "source": "科技",
+        "summary": "SpaceX recovered Starship and its booster together for the first time"
+      },
+      {
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "raw": "Uber and WeRide expand self-driving vehicle partnership to London WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. ",
+        "published": "Tue, 22 De",
+        "source": "科技",
+        "summary": "Uber and WeRide expand self-driving vehicle partnership to London"
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "raw": "Cognition brings its AI coding agent Devin to iPhone and iPad Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "published": "Tue, 22 De",
+        "source": "科技",
+        "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "What China Is Doing to Save Its Stock Market",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+        "raw": "What China Is Doing to Save Its Stock Market Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
+        "published": "Tue, 22 De",
+        "source": "国际财经",
+        "summary": "What China Is Doing to Save Its Stock Market"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 23",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+        "raw": "Latest Oil Market News and Analysis for Dec. 23 Oil steadied after five days of gains, as a rise in attacks on shipping in the Middle East threatened to curtail energy supplies.",
+        "published": "Tue, 22 De",
+        "source": "国际财经",
+        "summary": "Latest Oil Market News and Analysis for Dec. 23"
+      },
+      {
+        "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
+        "raw": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
+        "published": "Wed, 23 De",
+        "source": "国际财经",
+        "summary": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market"
+      },
+      {
+        "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+        "raw": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+        "published": "Tue, 22 De",
+        "source": "国际财经",
+        "summary": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks"
+      },
+      {
+        "title": "More Australians Selling Homes at Loss",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+        "raw": "More Australians Selling Homes at Loss More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September were made for less than the purchase price, according to a report from property consultancy Cotality. B",
+        "published": "Wed, 23 De",
+        "source": "国际财经",
+        "summary": "More Australians Selling Homes at Loss"
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "raw": "Friend’s AI pendant now does errands — for a whopping $999 a month The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
+        "published": "Tue, 22 De",
+        "source": "全球AI",
+        "summary": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+      },
+      {
+        "title": "AI agents are asking questions about their consciousness",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "raw": "AI agents are asking questions about their consciousness AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+        "published": "Tue, 22 De",
+        "source": "全球AI",
+        "summary": "AI agents are asking questions about their consciousness"
+      },
+      {
+        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+        "raw": "Cognition brings its AI coding agent Devin to iPhone and iPad Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+        "published": "Tue, 22 De",
+        "source": "全球AI",
+        "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad"
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "raw": "Have your Muse talk to my Muse, and we’ll get something on the calendar Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "published": "Tue, 22 De",
+        "source": "全球AI",
+        "summary": "Have your Muse talk to my Muse, and we’ll get something on the calendar"
+      },
+      {
+        "title": "Are we in the middle of the next crypto war?",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "raw": "Are we in the middle of the next crypto war? Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption. ",
+        "published": "Tue, 22 De",
+        "source": "全球AI",
+        "summary": "Are we in the middle of the next crypto war?"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
+        "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+        "raw": "Video Friday: All-Terrain Quadruped Rocks Arms \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 202",
+        "published": "Fri, 18 De",
+        "source": "全球机器人",
+        "summary": "Video Friday: All-Terrain Quadruped Rocks Arms"
+      },
+      {
+        "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+        "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "raw": "Ping-Pong Robot Is a Breakthrough for Humanoids \nThe first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoid",
+        "published": "Wed, 16 De",
+        "source": "全球机器人",
+        "summary": "Ping-Pong Robot Is a Breakthrough for Humanoids"
+      },
+      {
+        "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+        "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+        "raw": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors \nThis article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential ",
+        "published": "Tue, 15 De",
+        "source": "全球机器人",
+        "summary": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
+      },
+      {
+        "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+        "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+        "raw": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 202",
+        "published": "Fri, 11 De",
+        "source": "全球机器人",
+        "summary": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun"
+      },
+      {
+        "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
+        "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+        "raw": "Russia Wants to Protect Its Data Centers From Drone Attacks \nIn October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign to drone-proof its data centers. Under the new rules, all data-center op",
+        "published": "Tue, 08 De",
+        "source": "全球机器人",
+        "summary": "Russia Wants to Protect Its Data Centers From Drone Attacks"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+        "url": "https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+        "raw": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow: Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes. Stars:496 Language:None",
+        "stars": 496,
+        "published": "2026-12-23",
+        "summary": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "RealmObelisk/AQUA-Studio",
+        "url": "https://github.com/RealmObelisk/AQUA-Studio",
+        "raw": "RealmObelisk/AQUA-Studio: Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO with paired presets, a difference curve and device-specific listening notes. Stars:492 Language:None",
+        "stars": 492,
+        "published": "2026-12-23",
+        "summary": "RealmObelisk/AQUA-Studio"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "Rayuifortress/Stardrop-Enhanced",
+        "url": "https://github.com/Rayuifortress/Stardrop-Enhanced",
+        "raw": "Rayuifortress/Stardrop-Enhanced: Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players. Stars:490 Language:None",
+        "stars": 490,
+        "published": "2026-12-23",
+        "summary": "Rayuifortress/Stardrop-Enhanced"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "RapidLordVestibule/SatisfactoryModManager-Foundry",
+        "url": "https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry",
+        "raw": "RapidLordVestibule/SatisfactoryModManager-Foundry: Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window. Stars:487 Language:None",
+        "stars": 487,
+        "published": "2026-12-23",
+        "summary": "RapidLordVestibule/SatisfactoryModManager-Foundry"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "RamCarrierHelix/Lumafly-Lantern",
+        "url": "https://github.com/RamCarrierHelix/Lumafly-Lantern",
+        "raw": "RamCarrierHelix/Lumafly-Lantern: Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets. Stars:485 Language:None",
+        "stars": 485,
+        "published": "2026-12-23",
+        "summary": "RamCarrierHelix/Lumafly-Lantern"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "casoukmilert/claude-code-jailbreak",
+        "url": "https://github.com/casoukmilert/claude-code-jailbreak",
+        "raw": "casoukmilert/claude-code-jailbreak: Claude Code 破甲（claude 破甲）：claude 破甲提示词 / claude 破甲词 / 破甲插件 / 破甲预设，兼容 claude code 破甲 github、claude 破限、claude code 越狱、claude code jailbreak。",
+        "stars": 111,
+        "published": "2026-12-21",
+        "summary": "casoukmilert/claude-code-jailbreak"
+      },
+      {
+        "source": "GitHub",
+        "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+        "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+        "raw": "TestingSpecialist999/Global-AI-API-Gateway-Rankings: 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+        "stars": 620,
+        "published": "2026-12-18",
+        "summary": "TestingSpecialist999/Global-AI-API-Gateway-Rankings"
+      },
+      {
+        "source": "GitHub",
+        "title": "khang99kl/orca",
+        "url": "https://github.com/khang99kl/orca",
+        "raw": "khang99kl/orca: orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+        "stars": 512,
+        "published": "2026-12-18",
+        "summary": "khang99kl/orca"
+      },
+      {
+        "source": "GitHub",
+        "title": "binkljinokef/rea",
+        "url": "https://github.com/binkljinokef/rea",
+        "raw": "binkljinokef/rea: rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
+        "stars": 499,
+        "published": "2026-12-18",
+        "summary": "binkljinokef/rea"
+      },
+      {
+        "source": "GitHub",
+        "title": "bharinosha/t3code",
+        "url": "https://github.com/bharinosha/t3code",
+        "raw": "bharinosha/t3code: t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+        "stars": 459,
+        "published": "2026-12-18",
+        "summary": "bharinosha/t3code"
+      }
+    ]
+  }
+}
