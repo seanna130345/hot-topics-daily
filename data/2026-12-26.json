@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-26 09:27",
+  "gold": {
+    "price": 782.1701644509459,
+    "change": 0.0,
+    "change_pct": 0.0
+  },
+  "sections": {
+    "world_news": [
+      {
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "raw": "Russia launches missile attack on Kyiv after Christmas ceasefire expires Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "published": "Sat, 26 De",
+        "source": "国际新闻",
+        "summary": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "raw": "China warns of global economic chaos over US chip law Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "published": "Fri, 25 De",
+        "source": "国际新闻",
+        "summary": "China warns of global economic chaos over US chip law"
+      },
+      {
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "raw": "US storms leave thousands without power and travel disrupted on Christmas Day The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+        "published": "Fri, 25 De",
+        "source": "国际新闻",
+        "summary": "US storms leave thousands without power and travel disrupted on Christmas Day"
+      },
+      {
+        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+        "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+        "raw": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless. ",
+        "published": "Fri, 25 De",
+        "source": "国际新闻",
+        "summary": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing"
+      },
+      {
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "raw": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "published": "Fri, 25 De",
+        "source": "国际新闻",
+        "summary": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+      }
+    ],
+    "china_news": [
+      {
+        "title": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7252946.shtml",
+        "raw": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t \n\t\t\t\t　　原标题：”光纤之父”高锟离世 享年84岁\n　　据香港媒体报道，香港中文大学前校长、有“光纤之父”之称的高锟，今天（9月23日）下午在医院离世，享年84岁。\n\n　　高锟光纤、宽带传送等科技成就极高，在国际学术领域获奖无数，并在2009年10月6日获得诺贝尔物理学奖，以表扬其“....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t“光纤之父”高锟离世 曾获诺贝尔物理学奖\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7224643.shtml",
+        "raw": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t \n\t\t\t\t　　原标题：我在瑞典学习工作12年，这台辱华节目槽点多到不忍直视\n　　文/ doufu\n　　观察者网、环球时报等已经对瑞典国家电视台播放的辱华电视节目“Svenska Nyheter（瑞典新闻）”做了翻译和介绍，我再发布个人版本的翻译意义很小，因此我决定做一些补充性的说明，并表达一些个....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t辱华节目主持人：在瑞典说侮辱中国人不会被查\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/o/2018-09-23/doc-ihkmwytn7197076.shtml",
+        "raw": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t \n\t\t\t\t原标题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　中新社香港9月23日电 题：“00后”香港“铁路迷”一路“快闪”拍照高铁通车：19分钟不够过瘾\n　　作者 香企容\n　　广深港高铁香港段(高铁香港段)23日正式通车，500多名搭乘香港西九龙站首发列车的乘....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t00后香港铁路迷搭高铁到深圳北站:19分钟不够过瘾\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ihkmwytn7187370.shtml",
+        "raw": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t \n\t\t\t\t　　原标题：这位市委书记香港请大师写“符文” 放枕下求保佑\n　　撰文 | 韩兵   \n　　9月20日，黑龙江省举行了反腐败警示教育大会，现职省级领导和省直单位主要负责同志、纪委书记（纪检监察组长）等432人到场学习。\n　　据了解，这是黑龙江省首次举办这样规模的警示教....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t这位市委书记香港请大师写“符文” 放枕下求保佑\n\t\t\t"
+      },
+      {
+        "title": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t",
+        "url": "http://go.rss.sina.com.cn/redirect.php?url=http://news.sina.com.cn/c/2018-09-23/doc-ifxeuwwr7474087.shtml",
+        "raw": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t \n\t\t\t\t　　原标题：头条 | 让美国失望了！“制裁”难阻中国进口军备，反而会――\n　　据《日本经济新闻》9月22日报道，特朗普政府20日决定对中国军方高官等实施制裁，理由是相关人员和机构违反《以制裁反击美国敌人法》从俄罗斯进口军事装备。\n　　报道称，特朗普政府将俄罗斯最重视的军....\n\t\t\t",
+        "published": "Sun, 23 Se",
+        "source": "国内新闻",
+        "summary": "\n\t\t\t\t让美国失望了 制裁难阻中国进口军备会引中俄反抗\n\t\t\t"
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "raw": "A look back at the European unicorns of 2026 57 new unicorns were born out of Europe in 2026 — more than one a week.  ",
+        "published": "Fri, 25 De",
+        "source": "科技",
+        "summary": "A look back at the European unicorns of 2026"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "raw": "2026 was the year AI pace-quitting became a thing Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "published": "Fri, 25 De",
+        "source": "科技",
+        "summary": "2026 was the year AI pace-quitting became a thing"
+      },
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "raw": "In defense of OpenAI’s anti-capitalist poet AI agents These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "published": "Thu, 24 De",
+        "source": "科技",
+        "summary": "In defense of OpenAI’s anti-capitalist poet AI agents"
+      },
+      {
+        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "raw": "Maven Pet tracks your dog’s vitals so you can chew them over with AI Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+        "published": "Thu, 24 De",
+        "source": "科技",
+        "summary": "Maven Pet tracks your dog’s vitals so you can chew them over with AI"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "raw": "Why tech made us feel insane this year The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",
+        "published": "Thu, 24 De",
+        "source": "科技",
+        "summary": "Why tech made us feel insane this year"
+      }
+    ],
+    "finance_news": [
+      {
+        "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+        "raw": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+        "published": "Sat, 26 De",
+        "source": "国际财经",
+        "summary": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials"
+      },
+      {
+        "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+        "raw": "Compounding and the Long Game: Masters in Business with Charley Ellis Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people over-estimate their own ta",
+        "published": "Fri, 25 De",
+        "source": "国际财经",
+        "summary": "Compounding and the Long Game: Masters in Business with Charley Ellis"
+      },
+      {
+        "title": "Charley Ellis on the Power of Compounding ",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+        "raw": "Charley Ellis on the Power of Compounding  Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates  and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own ta",
+        "published": "Fri, 25 De",
+        "source": "国际财经",
+        "summary": "Charley Ellis on the Power of Compounding "
+      },
+      {
+        "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "raw": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
+        "published": "Fri, 25 De",
+        "source": "国际财经",
+        "summary": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan"
+      },
+      {
+        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "raw": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened?\n\nJavier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role st",
+        "published": "Fri, 25 De",
+        "source": "国际财经",
+        "summary": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool"
+      }
+    ],
+    "ai_news": [
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "raw": "2026 was the year AI pace-quitting became a thing Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "published": "Fri, 25 De",
+        "source": "全球AI",
+        "summary": "2026 was the year AI pace-quitting became a thing"
+      },
+      {
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "raw": "In defense of OpenAI’s anti-capitalist poet AI agents These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "published": "Thu, 24 De",
+        "source": "全球AI",
+        "summary": "In defense of OpenAI’s anti-capitalist poet AI agents"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "raw": "Why tech made us feel insane this year The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",
+        "published": "Thu, 24 De",
+        "source": "全球AI",
+        "summary": "Why tech made us feel insane this year"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "raw": "Popular to-do app Things now works with ChatGPT and Claude Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "published": "Thu, 24 De",
+        "source": "全球AI",
+        "summary": "Popular to-do app Things now works with ChatGPT and Claude"
+      },
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "raw": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "published": "Wed, 23 De",
+        "source": "全球AI",
+        "summary": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+      }
+    ],
+    "robot_news": [
+      {
+        "title": "Video Friday: Happy Robot Holidays 2026!",
+        "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+        "raw": "Video Friday: Happy Robot Holidays 2026! \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 202",
+        "published": "Fri, 25 De",
+        "source": "全球机器人",
+        "summary": "Video Friday: Happy Robot Holidays 2026!"
+      },
+      {
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "raw": "Humanoid Robots Take a Step Back From Legs \nThe promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-s",
+        "published": "Thu, 24 De",
+        "source": "全球机器人",
+        "summary": "Humanoid Robots Take a Step Back From Legs"
+      },
+      {
+        "title": "The Top 5 Robotics Stories of 2026",
+        "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+        "raw": "The Top 5 Robotics Stories of 2026 \nFor better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be ",
+        "published": "Wed, 23 De",
+        "source": "全球机器人",
+        "summary": "The Top 5 Robotics Stories of 2026"
+      },
+      {
+        "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
+        "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+        "raw": "Video Friday: All-Terrain Quadruped Rocks Arms \nVideo Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion.ICRA 2027: 24–28 May 2027, SEOULRSS 2027: 6–11 July 202",
+        "published": "Fri, 18 De",
+        "source": "全球机器人",
+        "summary": "Video Friday: All-Terrain Quadruped Rocks Arms"
+      },
+      {
+        "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+        "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+        "raw": "Ping-Pong Robot Is a Breakthrough for Humanoids \n In a breakthrough demonstration, the  first humanoid robot that plays table tennis relying solely on onboard cameras could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids ",
+        "published": "Wed, 16 De",
+        "source": "全球机器人",
+        "summary": "Ping-Pong Robot Is a Breakthrough for Humanoids"
+      }
+    ],
+    "github_trending": [
+      {
+        "source": "GitHub Trending",
+        "title": "ahmetsaban63/ZekeHub",
+        "url": "https://github.com/ahmetsaban63/ZekeHub",
+        "raw": "ahmetsaban63/ZekeHub: ZekeHub is a multi-game script hub for Roblox  Stars:64 Language:None",
+        "stars": 64,
+        "published": "2026-12-26",
+        "summary": "ahmetsaban63/ZekeHub"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "platoonlordheal/wave-executor",
+        "url": "https://github.com/platoonlordheal/wave-executor",
+        "raw": "platoonlordheal/wave-executor: Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 26 December 2026. Stars:40 Language:None",
+        "stars": 40,
+        "published": "2026-12-26",
+        "summary": "platoonlordheal/wave-executor"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "windeconomicsouk/solara-executor",
+        "url": "https://github.com/windeconomicsouk/solara-executor",
+        "raw": "windeconomicsouk/solara-executor: Solara Executor 2026 — Solara Executor 2026 — free, fully keyless external Luau executor for Windows. Tabbed Lua editor, in-app script search, custom themes, pinned Roblox version. Part of the executor-pack. Page updated 26 December 2026. Stars:40 Language:None",
+        "stars": 40,
+        "published": "2026-12-26",
+        "summary": "windeconomicsouk/solara-executor"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "MortalDomain/potassium-executor",
+        "url": "https://github.com/MortalDomain/potassium-executor",
+        "raw": "MortalDomain/potassium-executor: Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 26 December 2026. Stars:40 Language:None",
+        "stars": 40,
+        "published": "2026-12-26",
+        "summary": "MortalDomain/potassium-executor"
+      },
+      {
+        "source": "GitHub Trending",
+        "title": "PlotRealmHollow/delta-executor",
+        "url": "https://github.com/PlotRealmHollow/delta-executor",
+        "raw": "PlotRealmHollow/delta-executor: Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 26 December 2026. Stars:40 Language:None",
+        "stars": 40,
+        "published": "2026-12-26",
+        "summary": "PlotRealmHollow/delta-executor"
+      }
+    ],
+    "claude_code": [
+      {
+        "source": "GitHub",
+        "title": "margaretthompson1990/claude-code-skills",
+        "url": "https://github.com/margaretthompson1990/claude-code-skills",
+        "raw": "margaretthompson1990/claude-code-skills: For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the coding agent.",
+        "stars": 270,
+        "published": "2026-12-22",
+        "summary": "margaretthompson1990/claude-code-skills"
+      },
+      {
+        "source": "GitHub",
+        "title": "forgwe958/claude-code-cli",
+        "url": "https://github.com/forgwe958/claude-code-cli",
+        "raw": "forgwe958/claude-code-cli: For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
+        "stars": 268,
+        "published": "2026-12-22",
+        "summary": "forgwe958/claude-code-cli"
+      },
+      {
+        "source": "GitHub",
+        "title": "kevincarter5229/claude-code-hooks",
+        "url": "https://github.com/kevincarter5229/claude-code-hooks",
+        "raw": "kevincarter5229/claude-code-hooks: Intercepts Claude Code lifecycle events to run shell commands on edits, tool calls and prompts with Claude Code Hooks.",
+        "stars": 265,
+        "published": "2026-12-22",
+        "summary": "kevincarter5229/claude-code-hooks"
+      },
+      {
+        "source": "GitHub",
+        "title": "casoukmilert/claude-code-jailbreak",
+        "url": "https://github.com/casoukmilert/claude-code-jailbreak",
+        "raw": "casoukmilert/claude-code-jailbreak: Claude Code 破甲（claude 破甲）：claude 破甲提示词 / claude 破甲词 / 破甲插件 / 破甲预设，兼容 claude code 破甲 github、claude 破限、claude code 越狱、claude code jailbreak。",
+        "stars": 217,
+        "published": "2026-12-21",
+        "summary": "casoukmilert/claude-code-jailbreak"
+      },
+      {
+        "source": "GitHub",
+        "title": "adaptyteam/paywall-expert",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "raw": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1202,
+        "published": "2026-12-24",
+        "summary": "adaptyteam/paywall-expert"
+      }
+    ]
+  }
+}
